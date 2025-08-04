@@ -7,6 +7,12 @@
 @tailwind utilities;
 @layer base {
   :root {
+    --header-min-height: 50px;
+    --footer-min-height: 80px;
+    --main-min-height: calc(
+      100vh - var(--header-min-height) - var(--footer-min-height)
+    );
+
     --background: 0 0% 100%;
     --foreground: 222.2 47.4% 11.2%;
     --muted: 210 40% 96.1%;
@@ -76,5 +82,19 @@
     --shadow-2xl: 0 25px 50px -12px rgba(0, 0, 0, 1);
     --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.01);
     --transform-press: scale(0.95);
+  }
+
+  body {
+    header {
+      min-height: var(--header-min-height);
+    }
+
+    main {
+      min-height: var(--main-min-height);
+    }
+
+    footer {
+      min-height: var(--footer-min-height);
+    }
   }
 }
