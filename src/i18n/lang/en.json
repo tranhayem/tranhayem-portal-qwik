@@ -1,0 +1,22 @@
+{
+  "routes": {
+    "about": "about"
+  },
+
+  "home": {
+    "title": "Home",
+    "description": "Welcome to Tranhayem's site!",
+    "greeting": "Hi 👋"
+  },
+
+  "about": {
+    "title": "About",
+    "description": "Welcome to Tranhayem's site!",
+    "content": "About page content"
+  },
+
+  "not-found": {
+    "title": "Page Not Found",
+    "content": "The page you are looking for does not exist."
+  }
+}

@@ -1,22 +1,25 @@
 import { component$ } from "@builder.io/qwik";
-import type { DocumentHead } from "@builder.io/qwik-city";
+import { type RequestHandler } from "@builder.io/qwik-city";
 
-import { HomePage } from "~/pages/home/HomePage";
+import { isValidLang } from "~/i18n";
+
+export const onGet: RequestHandler = ({ request, redirect }) => {
+  const acceptLang = request.headers.get("accept-language") || "";
+  const rawLangs = acceptLang.split(",").map((l) => l.split(";")[0].trim());
+  let fallbackLang: string | undefined;
+
+  for (const langCode of rawLangs) {
+    const short = langCode.slice(0, 2);
+    if (isValidLang(short)) {
+      fallbackLang = short;
+      break;
+    }
+  }
+
+  const defaultLang = fallbackLang ?? "en";
+  throw redirect(302, `/${defaultLang}`);
+};
 
 export default component$(() => {
-  return (
-    <>
-      <HomePage />
-    </>
-  );
+  return null;
 });
-
-export const head: DocumentHead = {
-  title: "Welcome to Qwik",
-  meta: [
-    {
-      name: "description",
-      content: "Qwik site description",
-    },
-  ],
-};

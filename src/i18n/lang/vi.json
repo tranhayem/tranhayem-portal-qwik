@@ -1,0 +1,22 @@
+{
+  "routes": {
+    "about": "gioi-thieu"
+  },
+
+  "home": {
+    "title": "Trang chủ",
+    "description": "Chào mừng bạn đến với trang web của Trần Hạ Yểm!",
+    "greeting": "Xin chào 👋"
+  },
+
+  "about": {
+    "title": "Giới thiệu",
+    "description": "Chào mừng bạn đến với trang web của Trần Hạ Yểm!",
+    "content": "Nội dung trang giới thiệu"
+  },
+
+  "not-found": {
+    "title": "Trang không tìm thấy",
+    "content": "Trang bạn đang tìm kiếm không tồn tại."
+  }
+}
