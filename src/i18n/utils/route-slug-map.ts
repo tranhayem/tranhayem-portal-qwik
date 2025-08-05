@@ -1,11 +1,13 @@
 import { NotFoundPage } from "~/pages/404/NotFoundPage";
 import { AboutPage } from "~/pages/about/AboutPage";
+import { HomePage } from "~/pages/home/HomePage";
 import { StoriesPage } from "~/pages/stories/StoriesPage";
 
-export type RouteKey = "about" | "stories" | 404;
-
-export const routeSlugToPage: Record<RouteKey, any> = {
+export const routeSlugToPage = {
+  "": HomePage,
+  "404": NotFoundPage,
   about: AboutPage,
   stories: StoriesPage,
-  404: NotFoundPage,
-};
+} as const;
+
+export type RouteKey = keyof typeof routeSlugToPage;

@@ -1,6 +1,9 @@
 {
   "routes": {
-    "about": "gioi-thieu"
+    "about": "gioi-thieu",
+    "stories": "truyen",
+    "home": "",
+    "404": "404"
   },
 
   "home": {
@@ -15,8 +18,18 @@
     "content": "Nội dung trang giới thiệu"
   },
 
+  "stories": {
+    "title": "Đọc truyện",
+    "description": "Chào mừng bạn đến với trang web của Trần Hạ Yểm!",
+    "content": "Nội dung trang đọc truyện"
+  },
+
   "not-found": {
-    "title": "Trang không tìm thấy",
-    "content": "Trang bạn đang tìm kiếm không tồn tại."
+    "title": "Không tìm thấy trang",
+    "content": "Trang bạn đang tìm kiếm không tồn tại.",
+    "actions": {
+      "goHome": "Về trang chủ",
+      "goBack": "Quay lại"
+    }
   }
 }

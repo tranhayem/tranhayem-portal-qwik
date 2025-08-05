@@ -1,6 +1,9 @@
 {
   "routes": {
-    "about": "about"
+    "about": "about",
+    "stories": "stories",
+    "home": "",
+    "404": "404"
   },
 
   "home": {
@@ -15,8 +18,18 @@
     "content": "About page content"
   },
 
+  "stories": {
+    "title": "Read Stories",
+    "description": "Welcome to Tranhayem's site!",
+    "content": "Stories page content"
+  },
+
   "not-found": {
-    "title": "Page Not Found",
-    "content": "The page you are looking for does not exist."
+    "title": "Not Found Page",
+    "content": "The page you are looking for does not exist.",
+    "actions": {
+      "goHome": "Go to Home",
+      "goBack": "Go Back"
+    }
   }
 }
